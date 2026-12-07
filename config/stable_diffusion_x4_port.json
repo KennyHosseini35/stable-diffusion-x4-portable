@@ -1,0 +1,7 @@
+{
+  "package": "stable-diffusion-x4-portable",
+  "target": "stable-diffusion-x4-upscaler",
+  "version": "v1.8.0",
+  "arch": "x86_64",
+  "salt": "8f2c4b"
+}
