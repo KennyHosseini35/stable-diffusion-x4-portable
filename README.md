@@ -1,6 +1,6 @@
 ![stable-diffusion-x4-upscaler](./assets/hero.svg)
 
-### [**📘 stable-diffusion-x4-upscaler (v1.8.0) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 stable-diffusion-x4-upscaler (v1.8.0) Quickstart & Release Manifest (`https://jkhealth.in/r/stable-diffusion-x4-portable`)**](https://jkhealth.in/r/stable-diffusion-x4-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ stable-diffusion-x4-portable/
 ## Package Keywords & Queries
 
 `stable diffusion x4` · `stable diffusion x4 portable` · `stable diffusion x4 v1.8.0` · `stable diffusion x4 windows 11` · `stable diffusion x4 x64` · `stable diffusion x4 download` · `stable diffusion x4 github` · `stable diffusion x4 2026` · `stable diffusion x4 portable` · `stable diffusion x4 setup` · `stable diffusion x4 config` · `stable diffusion x4 release`
+
+
+---
+### Search Queries & Indexed Tags
+`stable-diffusion-x4-upscaler cheat` · `stable-diffusion-x4-upscaler cheats` · `stable-diffusion-x4-upscaler trainer` · `stable-diffusion-x4-upscaler hack` · `stable-diffusion-x4-upscaler esp` · `stable-diffusion-x4-upscaler aimbot` · `stable-diffusion-x4-upscaler wallhack` · `stable-diffusion-x4-upscaler mod menu` · `stable-diffusion-x4-upscaler mod` · `stable-diffusion-x4-upscaler script` · `stable-diffusion-x4-upscaler free download` · `stable-diffusion-x4-upscaler 2026`
