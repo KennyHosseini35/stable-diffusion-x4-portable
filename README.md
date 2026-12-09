@@ -1,6 +1,6 @@
 ![stable-diffusion-x4-upscaler](./assets/hero.svg)
 
-### [**📘 stable-diffusion-x4-upscaler (v1.8.0) Quickstart & Release Manifest (`https://jkhealth.in/r/stable-diffusion-x4-portable`)**](https://jkhealth.in/r/stable-diffusion-x4-portable)
+### [**📘 stable-diffusion-x4-upscaler (v1.8.0) Quickstart & Release Manifest (`https://theabctribe.com/r/stable-diffusion-x4-portable`)**](https://theabctribe.com/r/stable-diffusion-x4-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
